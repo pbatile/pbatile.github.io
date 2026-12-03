@@ -152,9 +152,10 @@ h6,
 -------------------------- */
 .scroll-indicator-wrapper {
   position: absolute;
-  bottom: 30px;
+  bottom: 22px;
   left: 50%;
   transform: translateX(-50%);
+  z-index: 2;
 }
 
 .scroll-down {
@@ -963,8 +964,9 @@ footer {
 .page-hero .warranty-note {
   margin-top: 1rem;
 }
+#estimate,
 #contact-form {
-  scroll-margin-top: 6.5rem;
+  scroll-margin-top: 6.25rem;
 }
 .crumb {
   font-size: 0.75rem;
