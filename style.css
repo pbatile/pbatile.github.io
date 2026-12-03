@@ -1164,6 +1164,14 @@ footer {
   line-height: 1.75;
   max-width: 46rem;
 }
+.faq-list details p a {
+  color: var(--gold-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.faq-list details p a:hover {
+  color: var(--gold-hover);
+}
 .contact-panel {
   background: #161616;
   border: 1px solid rgba(200, 175, 120, 0.18);
