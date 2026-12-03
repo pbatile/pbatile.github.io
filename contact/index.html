@@ -106,9 +106,13 @@
 <li><a class="dropdown-item" href="/jupiter/">Jupiter</a></li>
 <li><a class="dropdown-item" href="/jupiter-farms/">Jupiter Farms</a></li>
 <li><a class="dropdown-item" href="/palm-beach-gardens/">Palm Beach Gardens</a></li>
+<li><a class="dropdown-item" href="/north-palm-beach/">North Palm Beach</a></li>
+<li><a class="dropdown-item" href="/riviera-beach/">Riviera Beach</a></li>
 <li><a class="dropdown-item" href="/west-palm-beach/">West Palm Beach</a></li>
 <li><a class="dropdown-item" href="/lake-worth-beach/">Lake Worth Beach</a></li>
+<li><a class="dropdown-item" href="/lantana/">Lantana</a></li>
 <li><a class="dropdown-item" href="/boynton-beach/">Boynton Beach</a></li>
+<li><a class="dropdown-item" href="/delray-beach/">Delray Beach</a></li>
 <li><a class="dropdown-item" href="/boca-raton/">Boca Raton</a></li>
 <li><a class="dropdown-item" href="/wellington/">Wellington</a></li>
 <li><a class="dropdown-item" href="/royal-palm-beach/">Royal Palm Beach</a></li>
@@ -151,23 +155,31 @@
           </div>
         </div>
         <div class="col-lg-7" id="estimate">
-          <p class="label-tag">Email us</p>
+          <p class="label-tag">Request a quote</p>
           <div class="section-divider"></div>
           <h2 class="section-title mb-3">Send a request</h2>
-          <p class="about-body">Your email app will open with this request addressed to pavzinfo@gmail.com.</p>
-          <form id="contact-form" class="contact-form">
+          <p class="about-body">Tell us about the room. This form emails pavzinfo@gmail.com. You can also call or text 561-632-7480.</p>
+          <form id="contact-form" class="contact-form" action="https://formsubmit.co/pavzinfo@gmail.com" method="POST">
+            <input class="hp-field" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_subject" value="New quote request - pbatile.com">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" value="https://pbatile.com/thank-you/">
             <label>Name
               <input name="name" type="text" required autocomplete="name" maxlength="120">
             </label>
             <label>Phone
               <input name="phone" type="tel" required autocomplete="tel" maxlength="40">
             </label>
+            <label>Email
+              <input name="email" type="email" required autocomplete="email" maxlength="120">
+            </label>
             <label>City in Palm Beach County
               <input name="city" type="text" autocomplete="address-level2" maxlength="80">
             </label>
-            <label>Service
-              <select name="service" required>
-                <option value="">Select a service</option>
+            <label>Project type
+              <select name="project_type" required>
+                <option value="">Select a project type</option>
                 <option>Bathroom tile</option>
                 <option>Shower tile</option>
                 <option>Floor tile</option>
@@ -178,17 +190,16 @@
                 <option>Flooring repair</option>
                 <option>Laminate flooring</option>
                 <option>Commercial tile</option>
+                <option>Labor-only tile</option>
+                <option>New construction</option>
               </select>
             </label>
             <label>What should we know?
               <textarea name="message" required maxlength="2000"></textarea>
             </label>
-            <button class="btn btn-gold" type="submit">Email pavzinfo@gmail.com</button>
-            <p class="form-note" id="form-status">Your email app will open with a message to pavzinfo@gmail.com. If it does not, call or text 561-632-7480.</p>
+            <button class="btn btn-gold" type="submit">Request a Quote</button>
+            <p class="form-note">We come to your home or job site for a free consultation. Phone and text hours are Monday through Friday, 9:00 AM to 4:30 PM.</p>
           </form>
-          <noscript>
-            <p class="form-note">Email <a href="mailto:pavzinfo@gmail.com">pavzinfo@gmail.com</a> directly, or call 561-632-7480.</p>
-          </noscript>
         </div>
       </div>
     </div>
@@ -221,13 +232,13 @@
 <a href="/jupiter/" class="footer-link">Jupiter</a>
 <a href="/jupiter-farms/" class="footer-link">Jupiter Farms</a>
 <a href="/palm-beach-gardens/" class="footer-link">Palm Beach Gardens</a>
-<span class="footer-link">North Palm Beach</span>
-<span class="footer-link">Riviera Beach</span>
+<a href="/north-palm-beach/" class="footer-link">North Palm Beach</a>
+<a href="/riviera-beach/" class="footer-link">Riviera Beach</a>
 <a href="/west-palm-beach/" class="footer-link">West Palm Beach</a>
 <a href="/lake-worth-beach/" class="footer-link">Lake Worth Beach</a>
-<span class="footer-link">Lantana</span>
+<a href="/lantana/" class="footer-link">Lantana</a>
 <a href="/boynton-beach/" class="footer-link">Boynton Beach</a>
-<span class="footer-link">Delray Beach</span>
+<a href="/delray-beach/" class="footer-link">Delray Beach</a>
 <a href="/boca-raton/" class="footer-link">Boca Raton</a>
 <a href="/wellington/" class="footer-link">Wellington</a>
 <a href="/royal-palm-beach/" class="footer-link">Royal Palm Beach</a>
@@ -256,33 +267,5 @@
   </footer>
   <a href="https://wa.me/15616327480" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp Chat"><i class="bi bi-whatsapp"></i></a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    function buildTileMailto(fields) {
-      var subject = "Tile estimate request from " + fields.name;
-      var lines = [
-        "Name: " + fields.name,
-        "Phone: " + fields.phone,
-        "City: " + (fields.city || ""),
-        "Service: " + fields.service,
-        "",
-        fields.message
-      ];
-      return "mailto:pavzinfo@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
-    }
-    document.getElementById("contact-form").addEventListener("submit", function (event) {
-      event.preventDefault();
-      var data = new FormData(this);
-      var href = buildTileMailto({
-        name: String(data.get("name") || "").trim(),
-        phone: String(data.get("phone") || "").trim(),
-        city: String(data.get("city") || "").trim(),
-        service: String(data.get("service") || "").trim(),
-        message: String(data.get("message") || "").trim()
-      });
-      var status = document.getElementById("form-status");
-      status.textContent = "Your email app is opening a message to pavzinfo@gmail.com.";
-      window.location.href = href;
-    });
-  </script>
 </body>
 </html>

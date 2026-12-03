@@ -85,11 +85,17 @@ h6,
 
 @media (max-width: 576px) {
   .whatsapp-float {
-    width: 55px;
-    height: 55px;
-    font-size: 28px;
-    bottom: 20px;
-    right: 20px;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    bottom: 14px;
+    right: 12px;
+  }
+  body {
+    padding-bottom: 4.75rem;
+  }
+  .btn {
+    max-width: calc(100% - 4.75rem);
   }
 }
 .section-divider {
@@ -749,8 +755,9 @@ img.logo-width {
   letter-spacing: 0.05em;
 }
 .review-source {
-  font-size: 0.7rem;
-  color: var(--clr-text-faint, #777);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--clr-text-muted, #9c9688);
 }
 
 .google-btn {
@@ -769,6 +776,12 @@ img.logo-width {
 .google-btn:hover {
   border-color: var(--clr-gold, #c8af78);
   color: var(--clr-gold, #c8af78);
+}
+.google-reviews-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
 }
 
 /* ─── SWIPER CUSTOM STYLES ────────────────────────────── */
@@ -981,6 +994,42 @@ footer {
 #estimate,
 #contact-form {
   scroll-margin-top: 6.25rem;
+}
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.simple-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5.5rem 1.25rem 6.5rem;
+  text-align: center;
+}
+.simple-page .wrap {
+  max-width: 36rem;
+}
+.simple-page .logo-width {
+  width: 120px;
+  margin-bottom: 1.4rem;
+}
+.simple-page .about-body {
+  margin-left: auto;
+  margin-right: auto;
+}
+.simple-page .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+.simple-page .hero-buttons .btn {
+  margin: 0;
 }
 .crumb {
   font-size: 0.75rem;
