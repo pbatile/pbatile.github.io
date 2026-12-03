@@ -376,6 +376,15 @@ img.logo-width {
   font-size: 1.02rem;
   line-height: 1.65;
 }
+.hero-trust a,
+a.contractor-link {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+.hero-trust a:hover,
+a.contractor-link:hover {
+  color: var(--gold-primary);
+}
 
 .warranty-note {
   color: #f3efe6;
@@ -992,7 +1001,8 @@ footer {
   margin-top: 1rem;
 }
 #estimate,
-#contact-form {
+#contact-form,
+#lvp {
   scroll-margin-top: 6.25rem;
 }
 .hp-field {
