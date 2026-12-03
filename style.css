@@ -261,6 +261,48 @@ img.logo-width {
   color: var(--gold-primary) !important;
 }
 
+.nav-cta {
+  display: flex;
+  align-items: center;
+}
+
+.btn-nav-cta {
+  padding: 0.55rem 0.95rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) {
+  .nav-cta {
+    margin-left: 0.35rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .nav-cta {
+    justify-content: center;
+    margin-top: 0.85rem;
+  }
+
+  .btn-nav-cta {
+    width: 100%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .nav-link {
+    font-size: 0.72rem;
+    margin: 0 2px;
+  }
+
+  .btn-nav-cta {
+    padding: 0.45rem 0.6rem;
+    font-size: 0.66rem;
+  }
+}
+
 /* Mobile Toggler to X Animation */
 .custom-toggler {
   border: none;
@@ -305,13 +347,36 @@ img.logo-width {
 -------------------------- */
 .hero-section {
   position: relative;
-  height: 100dvh;
-  min-height: 600px;
+  height: auto;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  padding: 6.5rem 0 5.5rem;
   background-image: url("./images/hero_bg.webp"); /* compressed webp, same photo */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   color: var(--light-white);
+}
+
+.hero-section > .container {
+  height: auto !important;
+}
+
+.hero-trust {
+  max-width: 40rem;
+  color: #f3efe6;
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.warranty-note {
+  color: var(--gold-primary);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin: 0.15rem 0 0;
 }
 
 .hero-overlay {
@@ -454,14 +519,14 @@ img.logo-width {
 /* ─── SERVICES ────────────────────────────────────────── */
 #services {
   padding: 7rem 0;
-  background: var(--clr-bg-2);
+  background: #121212;
 }
 .service-card {
   position: relative;
-  background: var(--clr-surface);
+  background: #1c1c18;
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
-  padding: 2.5rem 2rem;
+  padding: 2.2rem 1.8rem 4.4rem;
   height: 100%;
   overflow: hidden;
   transition: var(--transition);
@@ -487,7 +552,7 @@ img.logo-width {
   width: 52px;
   height: 52px;
   border-radius: var(--radius-sm);
-  background: var(--clr-gold-dim);
+  background: rgba(200, 175, 120, 0.12);
   border: 1px solid var(--clr-border);
   display: flex;
   align-items: center;
@@ -495,27 +560,35 @@ img.logo-width {
   font-size: 1.4rem;
   color: var(--clr-gold);
   margin-bottom: 1.4rem;
+  position: relative;
+  z-index: 1;
 }
 .service-title {
   font-size: 1.45rem;
   font-weight: 400;
   color: var(--clr-text);
   margin-bottom: 0.8rem;
+  position: relative;
+  z-index: 1;
 }
 .service-desc {
   font-size: 0.88rem;
   color: var(--clr-text-muted);
   line-height: 1.75;
+  position: relative;
+  z-index: 1;
 }
 .service-num {
   position: absolute;
-  bottom: 1.5rem;
-  right: 1.8rem;
-  font-size: 3.5rem;
-  font-weight: 300;
-  color: rgba(200, 175, 120, 0.06);
+  bottom: 0.85rem;
+  right: 1.15rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.6rem;
+  font-weight: 500;
+  color: rgba(200, 175, 120, 0.55);
   line-height: 1;
   pointer-events: none;
+  z-index: 0;
 }
 
 /* Service area */
@@ -857,6 +930,8 @@ footer {
   flex-wrap: wrap;
   gap: 0.75rem 1rem;
   margin-top: 1rem;
+  position: relative;
+  z-index: 1;
 }
 .service-links a {
   color: var(--gold-primary);
@@ -884,6 +959,12 @@ footer {
 .page-hero .about-body {
   max-width: 42rem;
   margin-bottom: 0;
+}
+.page-hero .warranty-note {
+  margin-top: 1rem;
+}
+#contact-form {
+  scroll-margin-top: 6.5rem;
 }
 .crumb {
   font-size: 0.75rem;
