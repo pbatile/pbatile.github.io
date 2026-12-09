@@ -117,8 +117,8 @@
     },
     {
       id: "materials",
-      q: "Who buys the tile and materials?",
-      a: "We do not supply tile. You choose and buy the tile, and we handle the installation. We're happy to tell you how much tile to order for your space.",
+      q: "Do I pick my own tile?",
+      a: "You pick the tile you like, and we handle the installation. We're happy to tell you how much tile to order for your space.",
       keys: [
         ["who buys", 8],
         ["buy the tile", 8],
@@ -200,7 +200,7 @@
     {
       id: "contractors",
       q: "Do you work with general contractors?",
-      a: "Yes. We work with general contractors and builders, and with homeowners. That includes labor-only tile, where the material is already chosen and we do the installation, and new-construction tile, set while the house is being built.",
+      a: "Yes. We work with general contractors, builders, and homeowners, including new-construction tile set while the house is being built.",
       keys: [
         ["general contractor", 8],
         ["contractor", 6],
@@ -295,7 +295,7 @@
     { id: "estimate", label: "Free estimate" },
     { id: "areas", label: "Areas we serve" },
     { id: "services", label: "What tile work do you do?" },
-    { id: "materials", label: "Who buys the tile?" },
+    { id: "materials", label: "Do I pick my own tile?" },
     { id: "hours", label: "Hours" }
   ];
 
