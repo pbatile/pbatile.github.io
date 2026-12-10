@@ -8,7 +8,7 @@
     "Hi! I'm the PBA Tile & Marble assistant. Ask me about our tile work, the areas we serve, or a free estimate.";
 
   var FALLBACK =
-    "I'm not sure about that one. Please leave your name and phone number, and Pabel will call or text you back. You can also call or text us directly at 561-632-7480 (Monday through Friday, 9:00 AM to 4:30 PM).";
+    "I'm not sure about that one. Please leave your name and phone number, and Pabel will call or text you back. You can also call or text us directly at 561-632-7480 (Monday to Friday, 9:00 AM to 4:30 PM).";
 
   var THANKS = "Thanks! Pabel will call or text you back.";
 
@@ -18,7 +18,7 @@
     {
       id: "estimate",
       q: "How do I get a free estimate?",
-      a: "Call or text 561-632-7480, use the quote form on our contact page (pbatile.com/contact/#estimate), or email pavzinfo@gmail.com. We come to your home or job site for a free in-home consultation, look at the space, and then prepare a detailed quote.",
+      a: "Call or text 561-632-7480, use the quote form on our contact page (pbatile.com/contact/#estimate), or email pavzinfo@gmail.com. We come to your home or job site for a free in-home consultation, look at the space, and then prepare a detailed quote, or text a few photos for a faster ballpark.",
       keys: [
         ["free estimate", 8],
         ["get an estimate", 7],
@@ -76,13 +76,13 @@
     {
       id: "stuart",
       q: "Do you install tile in Stuart, FL?",
-      a: "Yes. PBA Tile & Marble does tile installation in Stuart, FL. We come to your home or job site. Call or text 561-632-7480 to talk about your project.",
+      a: "Yes. PBA Tile & Marble does tile installation in Stuart, FL. We come to your home or job site. Send a few photos first so we can give you a ballpark before we drive out. Call or text 561-632-7480 to talk about your project.",
       keys: [["stuart", 12]]
     },
     {
       id: "psl",
       q: "Is there a tile installer near me in Port St. Lucie?",
-      a: "Yes. PBA Tile & Marble does tile installation in Port St. Lucie, FL. We come to your home or job site. Call or text 561-632-7480 to talk about your project.",
+      a: "Yes. PBA Tile & Marble does tile installation in Port St. Lucie, FL. We come to your home or job site. Send a few photos first so we can give you a ballpark before we drive out. Call or text 561-632-7480 to talk about your project.",
       keys: [
         ["port st lucie", 12],
         ["port saint lucie", 12],
@@ -93,7 +93,7 @@
     {
       id: "services",
       q: "What tile work do you do?",
-      a: "We install bathroom tile, showers and shower niches (including waterproof installations), floors, marble floors, kitchen backsplashes, and large-format tile. We also do flooring repair, LVP (Luxury Vinyl Plank) installation, and commercial tile for offices, retail stores, and restaurants.",
+      a: "Bathrooms and showers (cement board, waterproofing and tile), niches and benches, floors, LVP installation, marble, backsplashes, large-format tile, tile repairs, and commercial tile.",
       keys: [
         ["what tile work", 8],
         ["what do you do", 8],
@@ -104,13 +104,15 @@
         ["backsplash", 6],
         ["shower niche", 6],
         ["shower", 4],
+        ["bench", 5],
         ["marble floor", 5],
         ["marble", 4],
         ["lvp", 7],
         ["luxury vinyl", 7],
         ["commercial tile", 6],
         ["commercial", 4],
-        ["flooring repair", 7],
+        ["tile repair", 11],
+        ["cement board", 6],
         ["kitchen tile", 5],
         ["floor tile", 5]
       ]
@@ -118,10 +120,12 @@
     {
       id: "materials",
       q: "Do I pick my own tile?",
-      a: "You pick the tile you like, and we handle the installation. We're happy to tell you how much tile to order for your space.",
+      a: "You pick the tile you like, and we handle the installation. We're happy to tell you how much tile to order, including extra for cuts and waste.",
       keys: [
         ["who buys", 8],
         ["buy the tile", 8],
+        ["pick my own tile", 8],
+        ["pick the tile", 7],
         ["supply tile", 7],
         ["supply the tile", 7],
         ["do you supply", 7],
@@ -129,21 +133,21 @@
         ["do i buy", 6],
         ["sell tile", 7],
         ["purchase the tile", 6],
-        ["materials", 5],
-        ["labor only", 4]
+        ["materials", 5]
       ]
     },
     {
       id: "duration",
       q: "How long does a bathroom take?",
-      a: "Plan on about two weeks for a full bathroom. The first week covers demolition and prep: cement board, waterproofing, and sloping the shower floor. The tile installation takes about another week.",
+      a: "Most bathroom remodels take about 2 weeks, depending on size and materials.",
       keys: [
         ["how long does a bathroom", 8],
         ["how long does a shower", 8],
         ["bathroom take", 7],
         ["two weeks", 5],
-        ["cement board", 6],
-        ["full bathroom", 4]
+        ["2 weeks", 5],
+        ["full bathroom", 4],
+        ["remodel", 4]
       ]
     },
     {
@@ -163,7 +167,7 @@
     {
       id: "overtile",
       q: "Can you put new tile over old tile?",
-      a: "Only after a floor inspection. The existing tile must have no hollow spots or cracks, and we use a primer made for tile-over-tile. It raises the floor about 5/8 inch, which can affect doors.",
+      a: "Sometimes, after we inspect the floor. It raises the floor height, which can affect doors and transitions, so removal is often better.",
       keys: [
         ["tile over tile", 10],
         ["over old tile", 10],
@@ -190,7 +194,7 @@
     {
       id: "warranty",
       q: "Do you offer a warranty?",
-      a: "We give a 1-year warranty on our workmanship. Materials are covered by the manufacturer's warranty.",
+      a: "We give a 1-year workmanship warranty. Materials are covered by the manufacturer's warranty.",
       keys: [
         ["warranty", 8],
         ["workmanship", 6],
@@ -205,14 +209,13 @@
         ["general contractor", 8],
         ["contractor", 6],
         ["builder", 6],
-        ["new construction", 6],
-        ["labor only", 6]
+        ["new construction", 6]
       ]
     },
     {
       id: "hours",
       q: "What are your hours?",
-      a: "Phone and text hours are Monday through Friday, 9:00 AM to 4:30 PM. Saturday and Sunday are closed.",
+      a: "Phone and text hours are Monday to Friday, 9:00 AM to 4:30 PM. Saturday and Sunday are closed.",
       keys: [
         ["your hours", 8],
         ["what are your hours", 8],
@@ -230,7 +233,7 @@
     {
       id: "experience",
       q: "How long has PBA Tile & Marble installed tile?",
-      a: "More than 20 years in Palm Beach County. We are 5-Star Rated on Google Reviews.",
+      a: "More than 20 years of experience. Highly rated on Google.",
       keys: [
         ["how long have", 8],
         ["how many years", 8],
@@ -275,7 +278,7 @@
     {
       id: "payment",
       q: "Do you require a deposit / how can I pay?",
-      a: "A deposit is required to schedule the job. We accept cash, check, Zelle and PayPal, and credit card on request.",
+      a: "A deposit is required to schedule and hold your start date. Cash or check preferred. We also accept Zelle, PayPal and cards.",
       keys: [
         ["deposit", 8],
         ["how can i pay", 8],
@@ -284,9 +287,20 @@
         ["zelle", 6],
         ["paypal", 6],
         ["credit card", 6],
+        ["card", 5],
         ["accept cash", 6],
         ["form of payment", 6],
-        ["pay by", 5]
+        ["pay by", 5],
+        ["cash or check", 6]
+      ]
+    },
+    {
+      id: "plumbing",
+      q: "Do you do plumbing?",
+      a: "We focus on tile. Your plumber handles plumbing and fixtures, and we coordinate with them.",
+      keys: [
+        ["plumbing", 8],
+        ["plumber", 8]
       ]
     }
   ];
@@ -397,7 +411,7 @@
       (has(n, "broken") || has(n, "small job") || has(n, "cracked") || has(n, "repair")) &&
       !has(n, "what do you") &&
       !has(n, "what tile work") &&
-      !has(n, "flooring repair")
+      !has(n, "tile repair")
     ) {
       extra += 3;
     }
@@ -415,7 +429,6 @@
   var BLOCKED = [
     "drain",
     "pan",
-    "plumbing",
     "electrical",
     "electrician",
     "vanity",
