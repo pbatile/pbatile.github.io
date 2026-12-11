@@ -1,5 +1,5 @@
 /* PBA Tile & Marble — scripted chat (no third-party service).
-   Approved answers live in QUESTIONS. Do not add prices, fees, or new claims. */
+   Approved answers live in QUESTIONS. Do not add prices or new claims. The only fee mentioned is the 3.7% credit card processing fee, worded as in the FAQ. */
 (function (root) {
   var GREETING =
     "Hi! I'm the PBA Tile & Marble assistant. Ask me about our tile work, the areas we serve, or a free estimate.";
