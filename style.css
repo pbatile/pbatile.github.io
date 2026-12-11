@@ -546,6 +546,14 @@ img.logo-width {
   width: 100px;
   height: auto;
 }
+/* Blue wordmark fails on the dark hero photo. A light pad keeps it readable
+   only while the bar is transparent. The solid header is already light. */
+.navbar:not(.scrolled) .navbar-brand {
+  background: #f7f5f1;
+  border-radius: 6px;
+  padding: 0.28rem 0.45rem 0.22rem;
+  line-height: 0;
+}
 
 .navbar.scrolled {
   background-color: rgba(247, 245, 241, 0.96);
@@ -553,15 +561,23 @@ img.logo-width {
   padding-bottom: 0.5rem;
   box-shadow: 0 4px 16px rgba(28, 25, 20, 0.08);
 }
+/* Desktop links live inside .navbar-collapse, so dark text applies only
+   once the bar is solid, or inside the light phone menu panel. */
 .navbar.scrolled .nav-link,
-.navbar-collapse .nav-link {
+.navbar.scrolled .dropdown-toggle::after {
   color: var(--ink) !important;
+  border-top-color: var(--ink);
 }
 .navbar.scrolled .nav-link:hover,
 .navbar.scrolled .nav-link.active,
-.navbar-collapse .nav-link:hover,
-.navbar-collapse .nav-link.active {
+.navbar.scrolled .nav-link:hover.dropdown-toggle::after,
+.navbar.scrolled .nav-link.active.dropdown-toggle::after {
   color: var(--gold-text) !important;
+}
+.navbar.scrolled .dropdown-toggle::after,
+.navbar.scrolled .nav-link:hover.dropdown-toggle::after,
+.navbar.scrolled .nav-link.active.dropdown-toggle::after {
+  border-top-color: currentColor;
 }
 .navbar.scrolled .custom-toggler .icon-bar {
   background-color: var(--ink);
@@ -579,7 +595,7 @@ img.logo-width {
 }
 
 .nav-link {
-  color: var(--nav-text) !important;
+  color: #ffffff !important;
   font-size: 0.85rem;
   letter-spacing: 1px;
   font-weight: 500;
@@ -589,7 +605,10 @@ img.logo-width {
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--gold-primary) !important;
+  color: #ffffff !important;
+}
+.dropdown-toggle::after {
+  border-top-color: currentColor;
 }
 
 .nav-cta {
@@ -647,7 +666,7 @@ img.logo-width {
   display: block;
   width: 25px;
   height: 2px;
-  background-color: #f7f5f1;
+  background-color: #ffffff;
   margin: 6px 0;
   transition: all 0.3s ease;
 }
@@ -672,6 +691,20 @@ img.logo-width {
     border-radius: 8px;
     border: 1px solid var(--clr-border);
     box-shadow: 0 12px 32px rgba(28, 25, 20, 0.08);
+  }
+  .navbar-collapse .nav-link,
+  .navbar-collapse .dropdown-toggle::after {
+    color: var(--ink) !important;
+    border-top-color: var(--ink);
+  }
+  .navbar-collapse .nav-link:hover,
+  .navbar-collapse .nav-link.active {
+    color: var(--gold-text) !important;
+  }
+  .navbar-collapse .nav-link:hover.dropdown-toggle::after,
+  .navbar-collapse .nav-link.active.dropdown-toggle::after,
+  .navbar-collapse .dropdown-toggle::after {
+    border-top-color: currentColor;
   }
 }
 
