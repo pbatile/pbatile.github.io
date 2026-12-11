@@ -34,10 +34,12 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
     rel="stylesheet">
   <!-- Swiper CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"></noscript>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css"></noscript>
   <link rel="stylesheet" href="style.css">
 
 
@@ -134,7 +136,7 @@
 
   <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
     <div class="container-fluid px-4 px-lg-5">
-      <a class="navbar-brand" href="/"><img class="logo-width" src="logo.webp" alt="PBA Tile & Marble"></a>
+      <a class="navbar-brand" href="/"><img class="logo-width" src="logo.webp" alt="PBA Tile & Marble" width="240" height="101"></a>
 
       <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
         data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
@@ -200,7 +202,7 @@
             <span class="line"></span>
           </div>
 
-          <h1 class="hero-title mb-4 fw-bold">PBA Tile & Marble</h1>
+          <h1 class="hero-title mb-4 fw-bold">Tile Installation in West Palm Beach</h1>
           <h4 class="section-titles mb-4">Serving Palm Beach County & Surrounding Areas</h4>
 
           <p class="hero-description mx-auto mb-3">Expert tile installation, porcelain flooring, large-format tile work,
@@ -233,7 +235,7 @@
         <div class="col-lg-5">
           <div class="about-img-wrap pe-4 fade-up">
             <div class="about-frame"></div>
-            <img src="images/about-master-bath-glass-shower.webp" alt="Finished master bathroom with glass shower, tiled bench, and double vanity" class="about-img-main" />
+            <img src="images/about-master-bath-glass-shower.webp" alt="Finished master bathroom with glass shower, tiled bench, and double vanity" class="about-img-main" width="614" height="768" loading="lazy" decoding="async" />
             <div class="exp-badge">
               <span class="exp-badge-num">20+</span>
               <span class="exp-badge-text">Years of<br>Excellence</span>
@@ -357,9 +359,8 @@
         <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:0.40s">
           <div class="service-card">
             <div class="service-icon"><i class="bi-tools"></i></div>
-            <h3 class="service-title">Flooring Repair</h3>
-            <p class="service-desc">Reliable repair services for cracked tiles, damaged flooring, grout issues, and
-              uneven surfaces.</p>
+            <h3 class="service-title">Tile Repair</h3>
+            <p class="service-desc">Replacing cracked or loose tiles and regrouting.</p>
             <span class="service-num">07</span>
           </div>
         </div>
@@ -576,15 +577,8 @@
           </p>
 
           <div class="social-links">
-            <a target="_blank" href="https://www.instagram.com/pbatilemarble?igsh=cDhmMjJjY29tenRt&utm_source=qr"
-              target="_blank" class="social-link" title="Instagram">
-              <i class="bi bi-instagram"></i>
-            </a>
-
-            <a href="https://www.facebook.com/share/1BHcYK8eQH/?mibextid=wwXIfr" target="_blank" class="social-link"
-              title="Facebook">
-              <i class="bi bi-facebook"></i>
-            </a>
+            <a target="_blank" rel="noopener" href="https://www.instagram.com/pbatilemarble" class="social-link" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/Pbatilemarble/" target="_blank" rel="noopener" class="social-link" title="Facebook"><i class="bi bi-facebook"></i></a>
           </div>
         </div>
 
@@ -754,22 +748,22 @@
 
   <script>
     const portfolioData = [
-      { path: 'images/gallery1.webp', title: 'Geometric shower wall tile with a recessed shelf' },
-      { path: 'images/gallery2.jpeg', title: 'Fish scale tile on a full-height bathroom wall' },
-      { path: 'images/gallery3.webp', title: 'Stone-look shower walls, tiled bench, niche, and pebble floor' },
-      { path: 'images/gallery4.jpeg', title: 'Large-format marble-look wall and floor tile' },
-      { path: 'images/gallery5.jpeg', title: 'Marble-look shower walls, two niches, and diamond mosaic' },
-      { path: 'images/gallery6.webp', title: 'White subway wall tile, mosaic niche, and mosaic floor' },
-      { path: 'images/gallery7.webp', title: 'Marble-look shower walls with a niche and mosaic floor' },
-      { path: 'images/gallery8.webp', title: 'Patterned shower walls and a marble-look tile floor' },
-      { path: 'images/gallery9.jpeg', title: 'Marble-look shower walls with herringbone floor and a niche' },
-      { path: 'images/gallery10.jpeg', title: 'Marble-look shower walls, two niches, and fish scale tile' },
-      { path: 'images/gallery11.jpeg', title: 'Gray large-format marble-look tile with a herringbone niche' },
-      { path: 'images/gallery12.jpeg', title: 'Diamond mosaic wall tile and a mosaic shower floor' },
-      { path: 'images/gallery13.jpeg', title: 'Marble-look shower walls, tiled half wall, and mosaic floor' },
-      { path: 'images/gallery14.webp', title: 'Marble-look shower walls with a niche and hexagon floor' },
-      { path: 'images/gallery15.webp', title: 'Marble-look shower walls with a tiled bench and herringbone floor' },
-      { path: 'images/gallery16.webp', title: 'Large-format marble-look tile and a hexagon shower floor' }
+      { path: 'images/gallery1.webp', w: 1200, h: 1600, title: 'Geometric shower wall tile with a recessed shelf' },
+      { path: 'images/gallery2.jpeg', w: 1200, h: 1600, title: 'Fish scale tile on a full-height bathroom wall' },
+      { path: 'images/gallery3.webp', w: 900, h: 1200, title: 'Stone-look shower walls, tiled bench, niche, and pebble floor' },
+      { path: 'images/gallery4.jpeg', w: 1439, h: 1436, title: 'Large-format marble-look wall and floor tile' },
+      { path: 'images/gallery5.webp', w: 720, h: 960, title: 'Marble-look shower walls, two niches, and diamond mosaic' },
+      { path: 'images/gallery6.webp', w: 900, h: 1600, title: 'White subway wall tile, mosaic niche, and mosaic floor' },
+      { path: 'images/gallery7.webp', w: 1024, h: 1536, title: 'Marble-look shower walls with a niche and mosaic floor' },
+      { path: 'images/gallery8.webp', w: 1024, h: 1024, title: 'Patterned shower walls and a marble-look tile floor' },
+      { path: 'images/gallery9.jpeg', w: 739, h: 1600, title: 'Marble-look shower walls with herringbone floor and a niche' },
+      { path: 'images/gallery10.jpeg', w: 1200, h: 1600, title: 'Marble-look shower walls, two niches, and fish scale tile' },
+      { path: 'images/gallery11.jpeg', w: 1200, h: 1600, title: 'Gray large-format marble-look tile with a herringbone niche' },
+      { path: 'images/gallery12.jpeg', w: 960, h: 720, title: 'Diamond mosaic wall tile and a mosaic shower floor' },
+      { path: 'images/gallery13.jpeg', w: 1439, h: 1436, title: 'Marble-look shower walls, tiled half wall, and mosaic floor' },
+      { path: 'images/gallery14.webp', w: 1024, h: 1536, title: 'Marble-look shower walls with a niche and hexagon floor' },
+      { path: 'images/gallery15.webp', w: 900, h: 1600, title: 'Marble-look shower walls with a tiled bench and herringbone floor' },
+      { path: 'images/gallery16.webp', w: 900, h: 1600, title: 'Large-format marble-look tile and a hexagon shower floor' }
     ];
 
 
@@ -782,7 +776,7 @@
       col.innerHTML = `
       <a href="${item.path}" data-lightbox="work-gallery" data-title="${item.title}">
         <div class="portfolio-card">
-          <img src="${item.path}" class="img-fluid portfolio-img" alt="${item.title}" loading="lazy">
+          <img src="${item.path}" width="${item.w}" height="${item.h}" class="img-fluid portfolio-img" alt="${item.title}" loading="lazy" decoding="async">
           <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
             <div class="overlay-icon"><i class="bi bi-plus-lg text-white fs-4"></i></div>
           </div>
