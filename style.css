@@ -1,21 +1,25 @@
 :root {
-  /* Main Theme Colors */
+  /* Light theme. Gold fills stay #c9a24a; small gold text uses --gold-text so it clears WCAG AA on white. */
   --gold-primary: #c9a24a;
-  --black-primary: #000000d4;
+  --black-primary: #1a160e;
   --gold-hover: #b09267;
+  --gold-text: #6b4f16;
   --light-white: #f9f8f6f4;
   --Deep-light-white: #ffffff4b;
   --nav-text: #ffffff;
   --dark-bg: #121212;
-  --overlay-dark: rgba(18, 18, 18, 0.7);
-  --clr-gold: #c8af78;
-  --clr-border: rgba(200, 175, 120, 0.18);
-  --clr-bg-3: #1a1a14;
+  --paper: #f7f5f1;
+  --paper-alt: #efece6;
+  --card: #ffffff;
+  --ink: #1c1914;
+  --overlay-dark: rgba(28, 25, 20, 0.45);
+  --clr-gold: var(--gold-text);
+  --clr-border: rgba(90, 70, 30, 0.2);
+  --clr-bg-3: #efece6;
   --clr-white: #ffffff;
-  --clr-text-muted: #9c9688;
-  --clr-gold: #c8af78;
-  --clr-text: #f0ece2;
-  --light-border: #fff4f41e;
+  --clr-text-muted: #5c564c;
+  --clr-text: #1c1914;
+  --light-border: rgba(90, 70, 30, 0.16);
   --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 
   --radius-sm: 4px;
@@ -32,7 +36,8 @@ html {
 
 body {
   font-family: "Lato", sans-serif;
-  background-color: var(--dark-bg);
+  background-color: var(--paper);
+  color: var(--ink);
   overflow-x: hidden;
 }
 
@@ -71,7 +76,7 @@ h6,
   gap: 0.65rem;
   pointer-events: none;
   font-family: "Lato", sans-serif;
-  color: #f0ece2;
+  color: var(--ink);
 }
 .pba-chat-panel,
 .pba-chat-launcher {
@@ -84,12 +89,12 @@ h6,
   flex: 0 1 auto;
   min-height: 0;
   max-height: calc(100dvh - 11rem);
-  background: #141410;
-  border: 1px solid rgba(200, 175, 120, 0.28);
+  background: var(--card);
+  border: 1px solid var(--clr-border);
   border-radius: 16px;
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 18px 50px rgba(28, 25, 20, 0.12);
   overflow: hidden;
-  color-scheme: dark;
+  color-scheme: light;
 }
 .pba-chat-panel[hidden] {
   display: none !important;
@@ -101,8 +106,8 @@ h6,
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.7rem 0.55rem 0.7rem 1rem;
-  background: #1a1814;
-  border-bottom: 1px solid rgba(200, 175, 120, 0.2);
+  background: var(--paper-alt);
+  border-bottom: 1px solid var(--clr-border);
 }
 .pba-chat-kicker {
   display: block;
@@ -110,7 +115,7 @@ h6,
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 .pba-chat-header h2 {
   margin: 0;
@@ -118,7 +123,7 @@ h6,
   font-size: 1.45rem;
   font-weight: 500;
   line-height: 1.1;
-  color: #f0ece2;
+  color: var(--ink);
 }
 .pba-chat-close {
   width: 44px;
@@ -127,14 +132,14 @@ h6,
   border: 0;
   border-radius: 8px;
   background: transparent;
-  color: #f0ece2;
+  color: var(--ink);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
 }
 .pba-chat-close:hover {
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 .pba-chat-log {
   flex: 1 1 auto;
@@ -157,12 +162,12 @@ h6,
   margin: 0;
 }
 .pba-chat-bot {
-  background: #221f18;
-  border: 1px solid rgba(200, 175, 120, 0.16);
+  background: var(--paper-alt);
+  border: 1px solid var(--clr-border);
   border-bottom-left-radius: 4px;
 }
 .pba-chat-bot a {
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 .pba-chat-user {
   margin-left: auto;
@@ -180,7 +185,7 @@ h6,
 .pba-chat-suggest {
   font-family: inherit;
   cursor: pointer;
-  color: #f0ece2;
+  color: var(--ink);
   background: transparent;
 }
 .pba-chat-chip {
@@ -193,9 +198,9 @@ h6,
 }
 .pba-chat-chip:hover,
 .pba-chat-suggest:hover {
-  border-color: var(--gold-primary);
-  color: var(--gold-primary);
-  background: rgba(201, 162, 74, 0.12);
+  border-color: var(--gold-text);
+  color: var(--gold-text);
+  background: rgba(107, 79, 22, 0.08);
 }
 .pba-chat-suggest-label,
 .pba-chat-form-status,
@@ -206,7 +211,7 @@ h6,
   margin: 0.2rem 0 0.45rem;
 }
 .pba-chat-thanks {
-  color: #f0ece2;
+  color: var(--ink);
   margin: 0 0 0.75rem;
 }
 .pba-chat-suggestions {
@@ -216,8 +221,8 @@ h6,
   display: block;
   width: 100%;
   text-align: left;
-  background: #141410;
-  border: 1px solid rgba(200, 175, 120, 0.22);
+  background: var(--card);
+  border: 1px solid var(--clr-border);
   border-radius: 8px;
   padding: 0.55rem 0.7rem;
   margin-top: 0.35rem;
@@ -227,7 +232,7 @@ h6,
 .pba-chat-lead label {
   display: block;
   margin-top: 0.55rem;
-  color: #f0ece2;
+  color: var(--ink);
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -238,9 +243,9 @@ h6,
   display: block;
   width: 100%;
   margin-top: 0.3rem;
-  background: #101010;
-  color: #f0ece2;
-  border: 1px solid rgba(200, 175, 120, 0.28);
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid rgba(90, 70, 30, 0.35);
   border-radius: 4px;
   padding: 0.6rem 0.65rem;
   font-family: inherit;
@@ -254,7 +259,7 @@ h6,
   resize: vertical;
 }
 .pba-chat-composer input::placeholder {
-  color: #9c9688;
+  color: var(--clr-text-muted);
 }
 .pba-chat-lead button,
 .pba-chat-composer button,
@@ -300,9 +305,9 @@ h6,
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  border: 1px solid rgba(200, 175, 120, 0.5);
+  border: 1px solid var(--gold-text);
   border-radius: 4px;
-  color: #f0ece2;
+  color: var(--ink);
   font-size: 0.92rem;
   font-weight: 700;
 }
@@ -348,11 +353,11 @@ h6,
 .pba-chat button:focus-visible,
 .pba-chat input:focus-visible,
 .pba-chat textarea:focus-visible {
-  outline: 2px solid var(--gold-primary);
+  outline: 2px solid var(--gold-text);
   outline-offset: 2px;
 }
 .pba-chat-launcher:focus-visible {
-  outline-color: #fff;
+  outline-color: var(--ink);
   outline-offset: 3px;
 }
 .pba-chat-sr {
@@ -426,8 +431,8 @@ h6,
 
 .btn-outline-gold {
   background-color: transparent;
-  color: var(--light-white);
-  border: 1px solid var(--Deep-light-white);
+  color: var(--ink);
+  border: 2px solid var(--gold-text);
   padding: 12px 30px;
   font-weight: 600;
   border-radius: 4px;
@@ -435,14 +440,28 @@ h6,
 }
 
 .btn-outline-gold:hover {
-  background-color: var(--gold-hover);
+  background-color: var(--gold-primary);
+  border-color: var(--gold-primary);
   color: var(--black-primary);
 }
-/* Remove white focus border */
+.btn-gold:focus-visible,
 .btn-outline-gold:focus,
 .btn-outline-gold:focus-visible {
   box-shadow: none !important;
-  outline: none !important;
+  outline: 3px solid var(--ink) !important;
+  outline-offset: 3px;
+}
+.hero-section .btn-outline-gold {
+  color: #f7f5f1;
+  border-color: rgba(247, 245, 241, 0.9);
+}
+.hero-section .btn-outline-gold:hover {
+  background-color: var(--gold-primary);
+  border-color: var(--gold-primary);
+  color: var(--black-primary);
+}
+.hero-section .btn-outline-gold:focus-visible {
+  outline-color: #f7f5f1 !important;
 }
 /* -------------------------
    Animated Scroll Icon
@@ -529,10 +548,23 @@ img.logo-width {
 }
 
 .navbar.scrolled {
-  background-color: rgba(18, 18, 18, 0.95);
+  background-color: rgba(247, 245, 241, 0.96);
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 16px rgba(28, 25, 20, 0.08);
+}
+.navbar.scrolled .nav-link,
+.navbar-collapse .nav-link {
+  color: var(--ink) !important;
+}
+.navbar.scrolled .nav-link:hover,
+.navbar.scrolled .nav-link.active,
+.navbar-collapse .nav-link:hover,
+.navbar-collapse .nav-link.active {
+  color: var(--gold-text) !important;
+}
+.navbar.scrolled .custom-toggler .icon-bar {
+  background-color: var(--ink);
 }
 
 .navbar-brand {
@@ -615,7 +647,7 @@ img.logo-width {
   display: block;
   width: 25px;
   height: 2px;
-  background-color: var(--gold-primary);
+  background-color: #f7f5f1;
   margin: 6px 0;
   transition: all 0.3s ease;
 }
@@ -634,10 +666,12 @@ img.logo-width {
 
 @media (max-width: 991px) {
   .navbar-collapse {
-    background-color: rgba(18, 18, 18, 0.98);
+    background-color: var(--paper);
     padding: 1rem;
     margin-top: 1rem;
     border-radius: 8px;
+    border: 1px solid var(--clr-border);
+    box-shadow: 0 12px 32px rgba(28, 25, 20, 0.08);
   }
 }
 
@@ -679,7 +713,7 @@ a.contractor-link:hover {
 }
 
 .warranty-note {
-  color: #f3efe6;
+  color: var(--clr-text-muted);
   letter-spacing: 0;
   text-transform: none;
   font-size: 0.95rem;
@@ -691,6 +725,7 @@ a.contractor-link:hover {
 .hero-section .warranty-note {
   margin-left: auto;
   margin-right: auto;
+  color: #f7f5f1;
 }
 @media (max-width: 576px) {
   .hero-section {
@@ -747,7 +782,7 @@ a.contractor-link:hover {
   font-size: 1.1rem;
   max-width: 600px;
   font-weight: 300;
-  color: #cccccc;
+  color: #f7f5f1;
 }
 
 /* ─── ABOUT ───────────────────────────────────────────── */
@@ -792,8 +827,8 @@ a.contractor-link:hover {
   position: absolute;
   top: 2rem;
   left: -1.5rem;
-  background: var(--clr-gold);
-  color: var(--clr-bg);
+  background: var(--gold-primary);
+  color: var(--black-primary);
   padding: 1.2rem 1.4rem;
   border-radius: var(--radius-sm);
   text-align: center;
@@ -842,11 +877,11 @@ a.contractor-link:hover {
 /* ─── SERVICES ────────────────────────────────────────── */
 #services {
   padding: 7rem 0;
-  background: #121212;
+  background: var(--paper-alt);
 }
 .service-card {
   position: relative;
-  background: #1c1c18;
+  background: var(--card);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
   padding: 2.2rem 1.8rem 4.4rem;
@@ -908,7 +943,7 @@ a.contractor-link:hover {
   font-family: "Cormorant Garamond", serif;
   font-size: 2.6rem;
   font-weight: 500;
-  color: rgba(200, 175, 120, 0.55);
+  color: #8a7352;
   line-height: 1;
   pointer-events: none;
   z-index: 0;
@@ -919,7 +954,7 @@ a.contractor-link:hover {
   padding: 7rem 0rem;
 }
 .area {
-  background: var(--clr-bg-1);
+  background: var(--card);
   border: 1px solid var(--light-border);
   padding: 3rem;
   border-radius: 10px;
@@ -956,6 +991,7 @@ a.contractor-link:hover {
 /* Portfolio Card UI */
 #gallery {
   padding: 7rem 0rem;
+  background: var(--paper) !important;
 }
 .portfolio-card {
   position: relative;
@@ -1021,13 +1057,13 @@ a.contractor-link:hover {
 /* ─── REVIEWS ─────────────────────────────────────────── */
 #reviews {
   padding: 7rem 0;
-  background: var(--clr-bg, #1a1a1a);
-  color: #fff;
+  background: var(--card);
+  color: var(--ink);
 }
 
 .review-card {
-  background: var(--clr-surface, #242424);
-  border: 1px solid var(--clr-border, #333);
+  background: var(--paper-alt);
+  border: 1px solid var(--clr-border);
   border-radius: var(--radius-md, 8px);
   padding: 2rem;
   height: 100%;
@@ -1068,16 +1104,16 @@ a.contractor-link:hover {
   gap: 0.6rem;
   padding: 0.7rem 1.5rem;
   background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid var(--clr-border);
   border-radius: var(--radius-sm, 4px);
-  color: var(--clr-text-muted, #aaa);
+  color: var(--ink);
   font-size: 0.8rem;
   text-decoration: none;
   transition: var(--transition, 0.3s ease);
 }
 .google-btn:hover {
-  border-color: var(--clr-gold, #c8af78);
-  color: var(--clr-gold, #c8af78);
+  border-color: var(--gold-text);
+  color: var(--gold-text);
 }
 .google-reviews-btn {
   display: inline-flex;
@@ -1108,12 +1144,12 @@ a.contractor-link:hover {
 .custom-next {
   width: 45px;
   height: 45px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(28, 25, 20, 0.35);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--clr-text, #fff);
+  color: var(--ink);
   cursor: pointer;
   transition: 0.3s ease;
 }
@@ -1131,14 +1167,16 @@ a.contractor-link:hover {
 }
 
 .cta {
-  background: linear-gradient(135deg, #1a1d22 0%, #0e1012 100%);
+  background: var(--paper-alt);
+  border-top: 1px solid var(--clr-border);
+  border-bottom: 1px solid var(--clr-border);
   text-align: center;
   padding: 6rem 0;
 }
 
 /* ─── FOOTER ──────────────────────────────────────────── */
 footer {
-  background: var(--clr-bg-2);
+  background: var(--paper-alt);
   border-top: 1px solid var(--clr-border);
   padding: 4rem 0 2rem;
 }
@@ -1240,20 +1278,20 @@ footer {
 
 /* ─── SEO round 2: inner pages, FAQ, contact ─────────── */
 .dropdown-menu {
-  background: #161616;
-  border: 1px solid rgba(200, 175, 120, 0.2);
+  background: var(--card);
+  border: 1px solid var(--clr-border);
   padding: 0.4rem 0;
 }
 .dropdown-item {
-  color: #f0ece2;
+  color: var(--ink);
   font-size: 0.84rem;
   letter-spacing: 0.02em;
   padding: 0.45rem 1rem;
 }
 .dropdown-item:hover,
 .dropdown-item:focus {
-  background: rgba(200, 175, 120, 0.12);
-  color: var(--gold-primary);
+  background: rgba(107, 79, 22, 0.08);
+  color: var(--gold-text);
 }
 .service-links {
   display: flex;
@@ -1264,27 +1302,27 @@ footer {
   z-index: 1;
 }
 .service-links a {
-  color: var(--gold-primary);
+  color: var(--gold-text);
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
 }
 .service-links a:hover {
-  color: var(--gold-hover);
+  color: var(--ink);
 }
 .area ul li a {
   color: inherit;
   text-decoration: none;
 }
 .area ul li a:hover {
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 
 .page-hero {
   padding: 8.5rem 0 3.5rem;
-  background: #16140f;
-  border-bottom: 1px solid rgba(200, 175, 120, 0.14);
+  background: var(--paper-alt);
+  border-bottom: 1px solid var(--clr-border);
 }
 .page-hero .about-body {
   max-width: 42rem;
@@ -1341,7 +1379,7 @@ footer {
   margin-bottom: 1rem;
 }
 .crumb a {
-  color: var(--gold-primary);
+  color: var(--gold-text);
   text-decoration: none;
 }
 .crumb span {
@@ -1351,7 +1389,7 @@ footer {
   padding: 4.5rem 0;
 }
 .page-section.alt {
-  background: #161616;
+  background: var(--paper-alt);
 }
 .prose p {
   color: var(--clr-text-muted);
@@ -1386,7 +1424,7 @@ footer {
   border: 1px solid rgba(200, 175, 120, 0.18);
   border-radius: 8px;
   text-decoration: none;
-  background: #141414;
+  background: var(--card);
 }
 .related-card strong {
   display: block;
@@ -1405,7 +1443,7 @@ footer {
   border-color: rgba(200, 175, 120, 0.45);
 }
 .related-card:hover strong {
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 .fact-list {
   list-style: none;
@@ -1419,23 +1457,23 @@ footer {
   font-size: 0.92rem;
 }
 .fact-list a {
-  color: var(--gold-primary);
+  color: var(--gold-text);
   text-decoration: none;
 }
 .faq-more {
-  color: var(--gold-primary);
+  color: var(--gold-text);
   text-decoration: none;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-size: 0.78rem;
 }
 .faq-more:hover {
-  color: var(--gold-hover);
+  color: var(--ink);
 }
 
 #home-faq {
   padding: 5.5rem 0;
-  background: #121212;
+  background: var(--paper);
 }
 .faq-list details {
   border-bottom: 1px solid rgba(200, 175, 120, 0.16);
@@ -1443,14 +1481,14 @@ footer {
 }
 .faq-list summary {
   cursor: pointer;
-  color: #f0ece2;
+  color: var(--ink);
   font-family: "Cormorant Garamond", serif;
   font-size: 1.45rem;
   font-weight: 400;
   line-height: 1.3;
 }
 .faq-list summary:hover {
-  color: var(--gold-primary);
+  color: var(--gold-text);
 }
 .faq-list details p {
   color: var(--clr-text-muted);
@@ -1459,22 +1497,22 @@ footer {
   max-width: 46rem;
 }
 .faq-list details p a {
-  color: var(--gold-primary);
+  color: var(--gold-text);
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
 .faq-list details p a:hover {
-  color: var(--gold-hover);
+  color: var(--ink);
 }
 .contact-panel {
-  background: #161616;
-  border: 1px solid rgba(200, 175, 120, 0.18);
+  background: var(--card);
+  border: 1px solid var(--clr-border);
   border-radius: 8px;
   padding: 1.5rem;
 }
 .contact-form label {
   display: block;
-  color: #f0ece2;
+  color: var(--ink);
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1486,9 +1524,9 @@ footer {
   display: block;
   width: 100%;
   margin-top: 0.4rem;
-  background: #101010;
-  color: #f0ece2;
-  border: 1px solid rgba(200, 175, 120, 0.28);
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid rgba(90, 70, 30, 0.35);
   border-radius: 4px;
   padding: 0.75rem 0.85rem;
   font: inherit;
@@ -1498,6 +1536,27 @@ footer {
 .contact-form textarea {
   min-height: 140px;
   resize: vertical;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--gold-text);
+  border-color: var(--gold-text);
+  background: var(--card);
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: var(--clr-text-muted);
+}
+.prose a,
+.about-body a,
+.debine_clr a {
+  color: var(--gold-text);
+}
+.prose a:hover,
+.about-body a:hover,
+.debine_clr a:hover {
+  color: var(--ink);
 }
 .form-note {
   color: var(--clr-text-muted);
