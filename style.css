@@ -525,6 +525,7 @@ h6,
 }
 img.logo-width {
   width: 100px;
+  height: auto;
 }
 
 .navbar.scrolled {
@@ -760,6 +761,7 @@ a.contractor-link:hover {
 }
 .about-img-main {
   width: 100%;
+  height: auto;
   aspect-ratio: 4/5;
   object-fit: cover;
   border-radius: var(--radius-md);
@@ -1365,6 +1367,7 @@ footer {
 }
 .job-photo {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 8px;
