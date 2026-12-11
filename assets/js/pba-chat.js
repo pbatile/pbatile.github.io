@@ -275,7 +275,7 @@
     {
       id: "payment",
       q: "Do you require a deposit / how can I pay?",
-      a: "A deposit is required to schedule and hold your start date. Cash or check preferred. We also accept Zelle, PayPal and cards.",
+      a: "A deposit is required to schedule and hold your start date. Cash or check preferred. We also accept Zelle, PayPal and cards. Credit card payments are available on request and include a 3.7% processing fee.",
       keys: [
         ["deposit", 8],
         ["how can i pay", 8],
