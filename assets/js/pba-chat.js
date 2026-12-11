@@ -1,9 +1,6 @@
 /* PBA Tile & Marble — scripted chat (no third-party service).
-   SHOW_WHATSAPP: set to true to show a WhatsApp button beside Call and Text.
    Approved answers live in QUESTIONS. Do not add prices, fees, or new claims. */
 (function (root) {
-  var SHOW_WHATSAPP = false;
-
   var GREETING =
     "Hi! I'm the PBA Tile & Marble assistant. Ask me about our tile work, the areas we serve, or a free estimate.";
 
@@ -489,19 +486,10 @@
         aria: "Text 561-632-7480"
       }
     ];
-    if (SHOW_WHATSAPP) {
-      items.push({
-        label: "WhatsApp",
-        href: "https://wa.me/15616327480",
-        aria: "WhatsApp",
-        external: true
-      });
-    }
     return items;
   }
 
   var api = {
-    SHOW_WHATSAPP: SHOW_WHATSAPP,
     GREETING: GREETING,
     FALLBACK: FALLBACK,
     THANKS: THANKS,
