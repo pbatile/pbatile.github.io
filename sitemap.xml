@@ -115,6 +115,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://pbatile.com/south-palm-beach/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pbatile.com/ocean-ridge/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pbatile.com/gulf-stream/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pbatile.com/highland-beach/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://pbatile.com/general-contractors/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
