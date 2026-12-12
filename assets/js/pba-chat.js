@@ -44,7 +44,7 @@
     {
       id: "areas",
       q: "Which areas do you serve?",
-      a: "We are based in West Palm Beach and come to your home or job site. From Jupiter south to Boca Raton, that includes Palm Beach Gardens, North Palm Beach, Riviera Beach, West Palm Beach, Lake Worth Beach, Lantana, Boynton Beach, and Delray Beach. We also come to Jupiter Farms, Wellington, Royal Palm Beach, and Loxahatchee.",
+      a: "We are based in West Palm Beach and come to your home or job site. From Jupiter south to Boca Raton, that includes Palm Beach Gardens, North Palm Beach, Riviera Beach, West Palm Beach, Lake Worth Beach, South Palm Beach, Lantana, Boynton Beach, Ocean Ridge, Gulf Stream, Delray Beach, and Highland Beach. We also come to Jupiter Farms, Wellington, Royal Palm Beach, and Loxahatchee.",
       keys: [
         ["areas we serve", 8],
         ["service area", 8],
@@ -65,6 +65,10 @@
         ["wellington", 6],
         ["royal palm", 6],
         ["loxahatchee", 6],
+        ["south palm beach", 8],
+        ["ocean ridge", 8],
+        ["gulf stream", 8],
+        ["highland beach", 8],
         ["jupiter", 5],
         ["palm beach county", 5],
         ["palm beach", 5]
