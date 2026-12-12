@@ -557,6 +557,88 @@
           <i class="bi bi-chat-left-text-fill me-2 active"></i> Text for Estimate
         </a>
       </div>
+      <div class="home-quote" id="home-quote">
+        <h2 class="section-title">Get a free quote</h2>
+        <p class="about-body">Tell us about the job. Call or text 561-632-7480.</p>
+        <form id="home-quote-form" class="contact-form home-quote-form" action="https://formsubmit.co/pavzinfo@gmail.com" method="POST">
+          <input class="hp-field" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Homepage quote request - pbatile.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_next" value="https://pbatile.com/thank-you/">
+          <input type="hidden" name="source" value="Homepage quote form">
+          <div class="home-quote-fields">
+            <div class="field">
+              <label for="hq-name">Name</label>
+              <input id="hq-name" name="name" type="text" required autocomplete="name" maxlength="120" aria-describedby="hq-name-error" data-error="hq-name-error">
+              <p class="field-error" id="hq-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="hq-phone">Phone</label>
+              <input id="hq-phone" name="phone" type="tel" required autocomplete="tel" maxlength="40" inputmode="tel" aria-describedby="hq-phone-error" data-error="hq-phone-error">
+              <p class="field-error" id="hq-phone-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="hq-city">City in Palm Beach County</label>
+              <input id="hq-city" name="city" type="text" required autocomplete="address-level2" maxlength="80" aria-describedby="hq-city-error" data-error="hq-city-error">
+              <p class="field-error" id="hq-city-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="hq-job">Job type</label>
+              <select id="hq-job" name="job_type" required aria-describedby="hq-job-error" data-error="hq-job-error">
+                <option value="">Select a job type</option>
+                <option>Floor tile</option>
+                <option>Shower / bathroom</option>
+                <option>Backsplash</option>
+                <option>Tile repair</option>
+                <option>LVP</option>
+                <option>Other</option>
+              </select>
+              <p class="field-error" id="hq-job-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <fieldset class="home-quote-optional">
+            <legend class="label-tag">Optional</legend>
+            <div class="home-quote-fields">
+              <div class="field">
+                <label for="hq-email">Email</label>
+                <input id="hq-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="hq-email-error" data-error="hq-email-error">
+                <p class="field-error" id="hq-email-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="hq-role">I'm a</label>
+                <select id="hq-role" name="customer_type">
+                  <option value="">Select one</option>
+                  <option>Homeowner</option>
+                  <option>Contractor / builder</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hq-sqft">Approximate sq ft</label>
+                <input id="hq-sqft" name="approximate_sq_ft" type="number" inputmode="numeric" min="1" max="100000" step="1" autocomplete="off" aria-describedby="hq-sqft-error" data-error="hq-sqft-error">
+                <p class="field-error" id="hq-sqft-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="hq-start">Hoped-for start date</label>
+                <input id="hq-start" name="hoped_for_start" type="date" autocomplete="off" aria-describedby="hq-start-error" data-error="hq-start-error">
+                <p class="field-error" id="hq-start-error" aria-live="polite"></p>
+              </div>
+              <div class="field field-wide">
+                <label for="hq-photo">Photo or plan</label>
+                <input id="hq-photo" name="attachment" type="file" accept="image/*,.pdf,application/pdf" aria-describedby="hq-photo-hint hq-photo-error" data-error="hq-photo-error">
+                <p class="field-hint" id="hq-photo-hint">One photo or plan. 10 MB maximum.</p>
+                <p class="field-error" id="hq-photo-error" aria-live="polite"></p>
+              </div>
+              <div class="field field-wide">
+                <label for="hq-message">Short message</label>
+                <textarea id="hq-message" name="message" maxlength="2000" rows="3"></textarea>
+              </div>
+            </div>
+          </fieldset>
+          <button class="btn btn-gold" type="submit">Request a Quote</button>
+          <p class="form-note">Call or text 561-632-7480. Phone and text hours are Monday through Friday, 9:00 AM to 4:30 PM.</p>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -898,6 +980,89 @@
       navbarScroll();
 
     });
+  </script>
+  <script>
+    (function () {
+      var form = document.getElementById("home-quote-form");
+      if (!form) return;
+      form.setAttribute("novalidate", "novalidate");
+      var fileLimit = 10 * 1024 * 1024;
+      var messages = {
+        name: "Enter your name.",
+        phone: "Enter your phone number.",
+        city: "Enter the city in Palm Beach County.",
+        job_type: "Select a job type.",
+        email: "Enter a valid email address.",
+        approximate_sq_ft: "Enter a whole number of square feet.",
+        hoped_for_start: "Enter a valid date.",
+        attachment: "Choose a file under 10 MB."
+      };
+
+      function checkFile() {
+        var input = form.elements.attachment;
+        if (!input) return;
+        var file = input.files && input.files[0];
+        if (file && file.size > fileLimit) input.setCustomValidity(messages.attachment);
+        else input.setCustomValidity("");
+      }
+
+      function checkTrim(input) {
+        if (input.name !== "name" && input.name !== "phone" && input.name !== "city") return;
+        if (input.value.trim() === "") input.setCustomValidity(messages[input.name]);
+        else input.setCustomValidity("");
+      }
+
+      function messageFor(input) {
+        if (input.validity.valid) return "";
+        if (input.validity.valueMissing || input.validity.customError) {
+          return messages[input.name] || input.validationMessage || "Check this field.";
+        }
+        return messages[input.name] || "Check this field.";
+      }
+
+      function showError(input) {
+        var error = document.getElementById(input.getAttribute("data-error"));
+        if (!error) return;
+        var message = messageFor(input);
+        error.textContent = message;
+        if (message) input.setAttribute("aria-invalid", "true");
+        else input.removeAttribute("aria-invalid");
+      }
+
+      form.addEventListener("input", function (event) {
+        var input = event.target;
+        if (!input.willValidate || input.getAttribute("aria-invalid") !== "true") return;
+        checkTrim(input);
+        showError(input);
+      });
+
+      form.addEventListener("change", function (event) {
+        var input = event.target;
+        if (!input.willValidate) return;
+        if (input.name === "attachment") checkFile();
+        checkTrim(input);
+        showError(input);
+      });
+
+      form.addEventListener("submit", function (event) {
+        checkFile();
+        var fileInput = form.elements.attachment;
+        var file = fileInput && fileInput.files && fileInput.files[0];
+        if (file && file.size <= fileLimit) form.enctype = "multipart/form-data";
+        else form.enctype = "application/x-www-form-urlencoded";
+        var firstInvalid = null;
+        Array.prototype.forEach.call(form.elements, function (el) {
+          if (!el.willValidate || !el.hasAttribute("data-error")) return;
+          checkTrim(el);
+          showError(el);
+          if (!el.validity.valid && !firstInvalid) firstInvalid = el;
+        });
+        if (firstInvalid) {
+          event.preventDefault();
+          firstInvalid.focus();
+        }
+      });
+    })();
   </script>
 
 </body>
