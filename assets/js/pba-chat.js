@@ -119,25 +119,6 @@
       ]
     },
     {
-      id: "materials",
-      q: "Do I pick my own tile?",
-      a: "You pick the tile you like, and we handle the installation. We're happy to tell you how much tile to order, including extra for cuts and waste.",
-      keys: [
-        ["who buys", 8],
-        ["buy the tile", 8],
-        ["pick my own tile", 8],
-        ["pick the tile", 7],
-        ["supply tile", 7],
-        ["supply the tile", 7],
-        ["do you supply", 7],
-        ["who provides", 6],
-        ["do i buy", 6],
-        ["sell tile", 7],
-        ["purchase the tile", 6],
-        ["materials", 5]
-      ]
-    },
-    {
       id: "duration",
       q: "How long does a bathroom take?",
       a: "Most bathroom remodels take about 2 weeks, depending on size and materials.",
@@ -154,7 +135,7 @@
     {
       id: "removal",
       q: "Do you remove the old tile?",
-      a: "Yes. Demolition and debris removal can be part of the job.",
+      a: "Yes, we handle full tile demolition and debris removal as part of your project.",
       keys: [
         ["remove the old", 8],
         ["remove old", 8],
@@ -310,7 +291,6 @@
     { id: "estimate", label: "Free estimate" },
     { id: "areas", label: "Areas we serve" },
     { id: "services", label: "What tile work do you do?" },
-    { id: "materials", label: "Do I pick my own tile?" },
     { id: "hours", label: "Hours" }
   ];
 
@@ -368,7 +348,6 @@
       has(n, "get an estimate");
     if (id === "price" && priceIntent && !estimateIntent) extra += 6;
     if (id === "estimate" && priceIntent && !estimateIntent) extra -= 4;
-    if (id === "materials" && tileQty) extra += 10;
     if (id === "price" && tileQty) extra -= 10;
 
     var years =
