@@ -222,10 +222,15 @@
                 <input id="work-other-specify" name="Other Work Specified" type="text" maxlength="160" aria-describedby="work-other-error" data-error="work-other-error">
                 <p class="field-error" id="work-other-error" aria-live="polite"></p>
               </div>
+              <p class="apply-legend-note mt-3" id="work-type-legend" data-i18n="workTypeLegend">How are you looking to work? (Optional)</p>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="work-type-legend">
+                <label class="choice"><input type="radio" name="Work Type" value="Helper / hourly or day-rate worker"> <span data-i18n="workTypeHelper">Helper / hourly or day-rate worker</span></label>
+                <label class="choice"><input type="radio" name="Work Type" value="Independent subcontractor (own tools / crew)"> <span data-i18n="workTypeSub">Independent subcontractor (own tools / crew)</span></label>
+              </div>
               <div class="apply-grid mt-3">
                 <div class="field">
                   <label for="pay" data-i18n="pay">Pay expectation (optional)</label>
-                  <input id="pay" name="Pay Expectation" type="text" maxlength="80" data-i18n-placeholder="payPh" placeholder="Hourly or per-day rate">
+                  <input id="pay" name="Pay Expectation" type="text" maxlength="80" data-i18n-placeholder="payPh" placeholder="Hourly, per-day, or per-sq-ft rate">
                 </div>
                 <div class="field">
                   <label for="start-date" data-i18n="startDate">Earliest available start date</label>
@@ -284,7 +289,6 @@
                 <label class="choice"><input type="checkbox" name="Days Available" value="Thursday"> <span data-i18n="dayThu">Thursday</span></label>
                 <label class="choice"><input type="checkbox" name="Days Available" value="Friday"> <span data-i18n="dayFri">Friday</span></label>
                 <label class="choice"><input type="checkbox" name="Days Available" value="Saturday"> <span data-i18n="daySat">Saturday</span></label>
-                <label class="choice"><input type="checkbox" name="Days Available" value="Sunday"> <span data-i18n="daySun">Sunday</span></label>
               </div>
               <div class="apply-grid mt-3">
                 <div>
@@ -376,6 +380,7 @@
               </div>
             </fieldset>
 
+            <p class="form-note" data-i18n="formPhotos">You can also text 2–3 photos of recent tile work to 561-632-7480.</p>
             <button class="btn btn-gold" type="submit" data-i18n="submit">Send work interest form</button>
             <p class="form-note" data-i18n="formNote">This form emails PBA Tile & Marble. Call or text 561-632-7480 if you prefer to talk. Phone and text hours are Monday through Friday, 9:00 AM to 4:30 PM.</p>
           </form>
