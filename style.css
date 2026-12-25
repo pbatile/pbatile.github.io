@@ -1952,3 +1952,63 @@ footer {
     top: 6.5rem;
   }
 }
+
+/* Click-to-play YouTube Shorts facade */
+.yt-shorts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
+  gap: 1.25rem;
+  margin: 1.25rem 0 0.5rem;
+}
+.yt-facade {
+  margin: 0;
+}
+.yt-facade-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #111;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.yt-facade-btn img,
+.yt-facade iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border: 0;
+  background: #111;
+}
+.yt-facade-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 16, 12, 0.28);
+}
+.yt-facade-play::before {
+  content: "";
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background: rgba(201, 162, 74, 0.94);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+.yt-facade-play::after {
+  content: "";
+  position: absolute;
+  margin-left: 0.2rem;
+  border-style: solid;
+  border-width: 0.55rem 0 0.55rem 0.95rem;
+  border-color: transparent transparent transparent #1a160e;
+}
+.yt-facade-btn:focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 3px;
+}
+
