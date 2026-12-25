@@ -174,16 +174,6 @@
       ]
     },
     {
-      id: "warranty",
-      q: "Do you offer a warranty?",
-      a: "We give a 1-year workmanship warranty. Materials are covered by the manufacturer's warranty.",
-      keys: [
-        ["warranty", 8],
-        ["workmanship", 6],
-        ["guarantee", 5]
-      ]
-    },
-    {
       id: "contractors",
       q: "Do you work with general contractors?",
       a: "Yes. We work with general contractors, builders, and homeowners, including new-construction tile set while the house is being built.",
