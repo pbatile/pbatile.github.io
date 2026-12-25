@@ -41,6 +41,44 @@ body {
   overflow-x: hidden;
 }
 
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 2000;
+  padding: 0.7rem 1rem;
+  background: #1a160e;
+  color: #ffffff;
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  border: 2px solid #c9a24a;
+  border-radius: 4px;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.skip-link:focus {
+  clip: auto;
+  clip-path: none;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  color: #ffffff;
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+#main:focus {
+  outline: none;
+}
+
 /* ---------------Typography------------ */
 h1,
 h2,
@@ -510,6 +548,18 @@ h6,
   display: inline-block;
   padding: 0 30px;
   color: var(--gold-primary);
+  font-family: "Cormorant Garamond", serif;
+  font-size: calc(1.275rem + 0.3vw);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 1200px) {
+  .section-titles {
+    font-size: 1.5rem;
+  }
 }
 
 /* Left Dot */
@@ -782,6 +832,7 @@ a.contractor-link:hover {
   letter-spacing: 3px;
   font-size: 0.8rem;
   font-weight: 700;
+  line-height: 1.2;
   margin: 0;
   font-family: "Lato", sans-serif;
 }
