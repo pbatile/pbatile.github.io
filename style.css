@@ -745,27 +745,9 @@ a.contractor-link:hover {
   color: var(--gold-primary);
 }
 
-.warranty-note {
-  color: var(--clr-text-muted);
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 0.95rem;
-  font-weight: 400;
-  line-height: 1.55;
-  margin: 0.85rem 0 0;
-  max-width: 38rem;
-}
-.hero-section .warranty-note {
-  margin-left: auto;
-  margin-right: auto;
-  color: #f7f5f1;
-}
 @media (max-width: 576px) {
   .hero-section {
     padding-bottom: 4.75rem;
-  }
-  .hero-section .warranty-note {
-    width: 14.25rem;
   }
 }
 
@@ -1360,9 +1342,6 @@ footer {
 .page-hero .about-body {
   max-width: 42rem;
   margin-bottom: 0;
-}
-.page-hero .warranty-note {
-  margin-top: 1rem;
 }
 #estimate,
 #contact-form,
