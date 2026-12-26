@@ -28,23 +28,16 @@
 
 
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="preload" as="image" href="images/hero_bg.webp" type="image/webp">
   <link rel="preload" as="style" href="style.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
-    rel="stylesheet">
-  <!-- Swiper CSS: below the fold -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.onload=null;this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"></noscript>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" media="print" onload="this.onload=null;this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css"></noscript>
+  <link rel="preload" href="/assets/fonts/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/S6uyw4BMUTPHjx4wXiWtFCc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/hero_bg-sm.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero_bg.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css">
   <link rel="stylesheet" href="style.css">
+  <noscript><link rel="stylesheet" href="/assets/vendor/swiper-bundle.min.css"><link rel="stylesheet" href="/assets/vendor/lightbox/css/lightbox.min.css"></noscript>
 
 
 
@@ -167,6 +160,9 @@
   ]
 }
 </script>
+  <script type="speculationrules">
+  {"prefetch":[{"source":"document","where":{"selector_matches":"a[href^='/']"},"eagerness":"moderate"}]}
+  </script>
 </head>
 
 <body>
@@ -175,7 +171,7 @@
 
   <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
     <div class="container-fluid px-4 px-lg-5">
-      <a class="navbar-brand" href="/"><img class="logo-width" src="logo.webp" alt="PBA Tile & Marble" width="240" height="101"></a>
+      <a class="navbar-brand" href="/"><img class="logo-width" src="logo.webp" alt="PBA Tile & Marble" width="240" height="101" decoding="async"></a>
 
       <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
         data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
@@ -1046,16 +1042,14 @@
     </div>
   </footer>
 
+  <script src="/assets/js/nav-prefetch.js" defer></script>
   <script src="/assets/js/pba-chat.js" defer></script>
-  <script src="/assets/js/yt-facade.js" defer></script>
 
 
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="/assets/js/home-deferred.js" defer></script>
   <!-- Swiper JS -->
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js" defer></script>
 
 
   <script>
@@ -1074,58 +1068,9 @@
 
   </script>
 
-  <!-- Swiper Initialization -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const swiper = new Swiper('.reviewsSwiper', {
-
-        slidesPerView: 1,
-        spaceBetween: 20,
-        loop: false,
-        autoHeight: true,
-
-
-        autoplay: {
-          delay: 5000,
-          disableOnInteraction: false,
-        },
-
-
-        navigation: {
-          nextEl: '.custom-next',
-          prevEl: '.custom-prev',
-        },
-
-
-        breakpoints: {
-
-          768: {
-            slidesPerView: 2,
-            spaceBetween: 24,
-          },
-
-          992: {
-            slidesPerView: 2,
-            spaceBetween: 30,
-          }
-        }
-      });
-    });
-  </script>
 
 
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      if (!window.lightbox) return;
-      lightbox.option({
-        'resizeDuration': 200,
-        'wrapAround': true,
-        'disableScrolling': false,
-        'positionFromTop': 0
-      });
-    });
-  </script>
 
   <script>
     document.addEventListener("DOMContentLoaded", function () {

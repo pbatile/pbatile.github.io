@@ -22,11 +22,12 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/images/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="preload" href="/assets/fonts/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/S6uyw4BMUTPHjx4wXiWtFCc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/logo.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css">
   <link rel="stylesheet" href="/style.css">
   
 <script type="application/ld+json">
@@ -78,13 +79,16 @@
   ]
 }
 </script>
+  <script type="speculationrules">
+  {"prefetch":[{"source":"document","where":{"selector_matches":"a[href^='/']"},"eagerness":"moderate"}]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <nav class="navbar navbar-expand-lg fixed-top scrolled" id="mainNav">
     <div class="container-fluid px-4 px-lg-5">
-      <a class="navbar-brand" href="/"><img class="logo-width" src="/logo.webp" alt="PBA Tile & Marble" width="240" height="101"></a>
+      <a class="navbar-brand" href="/"><img class="logo-width" src="/logo.webp" alt="PBA Tile & Marble" width="240" height="101" decoding="async" fetchpriority="high"></a>
       <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
         data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
         aria-label="Toggle navigation">
@@ -266,8 +270,8 @@
       </div>
     </div>
   </footer>
+  <script src="/assets/js/nav-prefetch.js" defer></script>
   <script src="/assets/js/pba-chat.js" defer></script>
-  <script src="/assets/js/yt-facade.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
 </body>
 </html>
