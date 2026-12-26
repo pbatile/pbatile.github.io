@@ -68,10 +68,13 @@
   }
 
   function startSwiper() {
-    if (swiperStarted) return;
+    if (swiperStarted) return swiperLoad || Promise.resolve();
     swiperStarted = true;
     loadCss("/assets/vendor/swiper-bundle.min.css");
-    loadScript("/assets/vendor/swiper-bundle.min.js").then(initSwiper);
+    swiperLoad = loadScript("/assets/vendor/swiper-bundle.min.js").then(function () {
+      initSwiper();
+    });
+    return swiperLoad;
   }
 
   function startGallery() {
@@ -85,6 +88,8 @@
       .then(initLightbox);
     return galleryLoad;
   }
+
+  var swiperLoad = null;
 
   var galleryLoad = null;
   function galleryStartedPromise() {
@@ -116,4 +121,8 @@
   } else {
     maybeLoad();
   }
+
+  window.pbaEnsureHomeWidgets = function () {
+    return Promise.all([startSwiper(), startGallery()]);
+  };
 })();

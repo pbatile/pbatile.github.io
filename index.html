@@ -169,7 +169,7 @@
   <a class="skip-link" href="#main">Skip to main content</a>
 
 
-  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <nav class="navbar navbar-expand-xl fixed-top" id="mainNav">
     <div class="container-fluid px-4 px-lg-5">
       <a class="navbar-brand" href="/"><img class="logo-width" src="logo.webp" alt="PBA Tile & Marble" width="240" height="101" decoding="async"></a>
 
@@ -225,6 +225,7 @@
           </li>
           <li class="nav-item"><a class="nav-link" href="/faq/">FAQ</a></li>
           <li class="nav-item"><a class="nav-link" href="/contact/">CONTACT</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-secondary" href="#builders">For Builders &amp; Remodelers</a></li>
           <li class="nav-item nav-cta"><a class="btn btn-gold btn-nav-cta" href="/contact/#estimate">Get a Free Estimate</a></li>
         </ul>
       </div>
@@ -260,6 +261,7 @@
               <i class="bi bi-chat-left-text-fill me-2 active"></i> Text for Estimate
             </a>
           </div>
+          <p class="hero-trustline">Free estimates · No obligation · Se habla español</p>
         </div>
       </div>
     </div>
@@ -603,8 +605,38 @@
     </div>
   </section>
 
-
-
+  <!-- ═══ WATCH OUR WORK ═════════════════════════════════════ -->
+  <section id="watch">
+    <div class="container">
+      <p class="label-tag fade-up">Project videos</p>
+      <div class="section-divider fade-up"></div>
+      <h2 class="section-title fade-up mb-3">Watch our work</h2>
+      <p class="about-body fade-up">Short clips of finished tile work from PBA Tile &amp; Marble. The player loads only after you press play.</p>
+      <div class="yt-shorts">
+        <figure class="yt-facade" data-yt="wd9SH8Xfh8w" data-title="Finished Custom Tile Bathrooms in Palm Beach County">
+          <button type="button" class="yt-facade-btn" aria-label="Play video: Finished Custom Tile Bathrooms in Palm Beach County">
+            <img src="images/shorts/wd9SH8Xfh8w.webp" alt="Finished custom tile bathrooms in Palm Beach County." width="480" height="854" loading="lazy" decoding="async">
+            <span class="yt-facade-play" aria-hidden="true"></span>
+          </button>
+          <figcaption class="photo-caption">Finished custom tile bathrooms in Palm Beach County.</figcaption>
+        </figure>
+        <figure class="yt-facade" data-yt="UIC11VGHJKg" data-title="Custom Shower in Delray Beach">
+          <button type="button" class="yt-facade-btn" aria-label="Play video: Custom Shower in Delray Beach">
+            <img src="images/shorts/UIC11VGHJKg.webp" alt="Custom shower tile from PBA Tile and Marble." width="480" height="854" loading="lazy" decoding="async">
+            <span class="yt-facade-play" aria-hidden="true"></span>
+          </button>
+          <figcaption class="photo-caption">Custom shower in Delray Beach.</figcaption>
+        </figure>
+        <figure class="yt-facade" data-yt="xhipoQkYrNI" data-title="Herringbone Kitchen Backsplash in Palm Beach County">
+          <button type="button" class="yt-facade-btn" aria-label="Play video: Herringbone Kitchen Backsplash in Palm Beach County">
+            <img src="images/shorts/xhipoQkYrNI.webp" alt="Herringbone kitchen backsplash in Palm Beach County." width="480" height="854" loading="lazy" decoding="async">
+            <span class="yt-facade-play" aria-hidden="true"></span>
+          </button>
+          <figcaption class="photo-caption">Herringbone kitchen backsplash in Palm Beach County.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <!-- ═══ REVIEWS ════════════════════════════════════════════ -->
   <section id="reviews">
@@ -615,6 +647,11 @@
           <div class="section-divider fade-up"></div>
           <h2 class="section-title fade-up">What Our Clients Say</h2>
         </div>
+      </div>
+      <div class="google-rating fade-up">
+        <p class="google-rating-stars" aria-label="5 stars">★★★★★</p>
+        <p class="google-rating-label">5-Star Rated on Google Reviews</p>
+        <a class="leave-review-link" href="https://share.google/FN2TMvXHhSEPU83LK" target="_blank" rel="noopener">Leave us a review</a>
       </div>
       <div class="swiper reviewsSwiper fade-up">
         <div class="swiper-wrapper">
@@ -896,6 +933,15 @@
                 <input id="hq-start" name="hoped_for_start" type="date" autocomplete="off" aria-describedby="hq-start-error" data-error="hq-start-error">
                 <p class="field-error" id="hq-start-error" aria-live="polite"></p>
               </div>
+              <div class="field">
+                <label for="hq-window">Preferred time window</label>
+                <select id="hq-window" name="preferred_time_window">
+                  <option value="">Select a time window</option>
+                  <option>Morning</option>
+                  <option>Afternoon</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
               <div class="field field-wide">
                 <label for="hq-photo">Photo or plan</label>
                 <input id="hq-photo" name="attachment" type="file" accept="image/*,.pdf,application/pdf" aria-describedby="hq-photo-hint hq-photo-error" data-error="hq-photo-error">
@@ -915,8 +961,62 @@
     </div>
   </section>
 
-
-
+  <!-- ═══ BUILDERS & REMODELERS ══════════════════════════════ -->
+  <section id="builders">
+    <div class="container">
+      <div class="builder-bid">
+        <p class="label-tag">For builders &amp; remodelers</p>
+        <div class="section-divider"></div>
+        <h2 class="section-title">Quick bid for custom home builders and residential remodelers</h2>
+        <p class="about-body">Send the job details for a Palm Beach County custom home or residential remodel. We will follow up by call or text at 561-632-7480.</p>
+        <form id="builder-bid-form" class="contact-form home-quote-form" action="https://formsubmit.co/pavzinfo@gmail.com" method="POST">
+          <input class="hp-field" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Builder remodeler quick bid - pbatile.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_next" value="https://pbatile.com/thank-you/">
+          <input type="hidden" name="source" value="Homepage builder remodeler quick-bid form">
+          <input type="hidden" name="customer_type" value="Custom home builder / residential remodeler">
+          <div class="home-quote-fields">
+            <div class="field">
+              <label for="bb-company">Company name</label>
+              <input id="bb-company" name="company_name" type="text" required autocomplete="organization" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="bb-contact">Contact name</label>
+              <input id="bb-contact" name="name" type="text" required autocomplete="name" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="bb-phone">Phone</label>
+              <input id="bb-phone" name="phone" type="tel" required autocomplete="tel" maxlength="40" inputmode="tel">
+            </div>
+            <div class="field">
+              <label for="bb-city">City in Palm Beach County</label>
+              <input id="bb-city" name="city" type="text" required autocomplete="address-level2" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="bb-sqft">Approx. sq ft</label>
+              <input id="bb-sqft" name="approximate_sq_ft" type="number" inputmode="numeric" min="1" max="100000" step="1" required autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="bb-start">Target start date</label>
+              <input id="bb-start" name="target_start" type="date" required autocomplete="off">
+            </div>
+            <div class="field field-wide">
+              <label for="bb-plans">Plans link (optional)</label>
+              <input id="bb-plans" name="plans_link" type="text" inputmode="url" maxlength="500" placeholder="https://">
+            </div>
+            <div class="field field-wide">
+              <label for="bb-scope">Brief scope note (optional)</label>
+              <textarea id="bb-scope" name="message" maxlength="2000" rows="3"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-gold" type="submit">Request a Quick Bid</button>
+          <p class="form-note">Call or text 561-632-7480. Phone and text hours are Monday through Friday, 9:00 AM to 4:30 PM.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 
   <!-- ═══ FOOTER ════════════════════════════════════════════ -->
   </main>
@@ -949,6 +1049,7 @@
           <a href="#reviews" class="footer-link">Reviews</a>
           <a href="#area" class="footer-link">Service Area</a>
           <a href="/faq/" class="footer-link">FAQ</a>
+          <a href="#builders" class="footer-link">For Builders &amp; Remodelers</a>
           <a href="/general-contractors/" class="footer-link">General Contractors</a>
           <a href="/contact/" class="footer-link">Contact</a>
           <a href="/apply/" class="footer-link">Work With Us</a>
@@ -1044,6 +1145,7 @@
 
   <script src="/assets/js/nav-prefetch.js" defer></script>
   <script src="/assets/js/pba-chat.js" defer></script>
+  <script src="/assets/js/yt-facade.js" defer></script>
 
 
 
@@ -1094,10 +1196,21 @@
 
           e.preventDefault();
 
-          window.scrollTo({
-            top: targetSection.offsetTop - 80,
-            behavior: "smooth"
-          });
+          const scrollToTarget = function () {
+            const navHeight = navbar.getBoundingClientRect().height;
+            window.scrollTo({
+              top: targetSection.getBoundingClientRect().top + window.pageYOffset - navHeight,
+              behavior: "smooth"
+            });
+          };
+
+          const reviews = document.getElementById("reviews");
+          const needsStableLayout = reviews && targetSection.offsetTop >= reviews.offsetTop;
+          if (needsStableLayout && typeof window.pbaEnsureHomeWidgets === "function") {
+            window.pbaEnsureHomeWidgets().then(scrollToTarget).catch(scrollToTarget);
+          } else {
+            scrollToTarget();
+          }
 
           const navbarCollapse = document.querySelector(".navbar-collapse");
 
