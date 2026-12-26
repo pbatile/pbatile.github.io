@@ -1196,10 +1196,21 @@
 
           e.preventDefault();
 
-          window.scrollTo({
-            top: targetSection.offsetTop - 80,
-            behavior: "smooth"
-          });
+          const scrollToTarget = function () {
+            const navHeight = navbar.getBoundingClientRect().height;
+            window.scrollTo({
+              top: targetSection.getBoundingClientRect().top + window.pageYOffset - navHeight,
+              behavior: "smooth"
+            });
+          };
+
+          const reviews = document.getElementById("reviews");
+          const needsStableLayout = reviews && targetSection.offsetTop >= reviews.offsetTop;
+          if (needsStableLayout && typeof window.pbaEnsureHomeWidgets === "function") {
+            window.pbaEnsureHomeWidgets().then(scrollToTarget).catch(scrollToTarget);
+          } else {
+            scrollToTarget();
+          }
 
           const navbarCollapse = document.querySelector(".navbar-collapse");
 
