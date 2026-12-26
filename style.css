@@ -2179,4 +2179,15 @@ footer {
     width: 100%;
   }
 }
+@media (min-width: 1200px) and (max-width: 1319.98px) {
+  #mainNav.navbar-expand-xl .nav-link {
+    font-size: 0.74rem;
+    margin: 0 2px;
+    letter-spacing: 0.04em;
+  }
+  #mainNav.navbar-expand-xl .btn-nav-cta {
+    padding: 0.45rem 0.65rem;
+    font-size: 0.66rem;
+  }
+}
 
