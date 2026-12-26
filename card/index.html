@@ -19,7 +19,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pabel Alvarez | PBA Tile &amp; Marble">
 <meta name="twitter:image" content="https://pbatile.com/card/pba-contact.png">
-<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="logo.webp" type="image/webp" fetchpriority="high">
 <style>
 *{box-sizing:border-box}
 :root{--blue:#1056be;--line:#e1e7f0;--ink:#102342}
@@ -55,7 +58,7 @@ body{padding:18px 12px}main{display:block;max-width:510px;border-radius:23px}art
 <a class="skip-link" href="#main">Skip to main content</a>
 <main id="main" tabindex="-1">
 <article>
-<img class="logo" src="logo.png" alt="PBA Tile & Marble">
+<img class="logo" src="logo.webp" alt="PBA Tile & Marble" width="420" height="179" decoding="async" fetchpriority="high">
 <h1>Pabel Alvarez</h1>
 <p class="location" data-icon="pin">Palm Beach County, FL</p>
 <div class="actions"><a href="tel:+15616327480" data-icon="call">Call</a><a href="sms:+15616327480" data-icon="text">Text</a></div>
@@ -68,4 +71,4 @@ body{padding:18px 12px}main{display:block;max-width:510px;border-radius:23px}art
 <p id="status" role="status"></p>
 </article>
 </main>
-<script src="app.js"></script></body></html>
+<script src="app.js" defer></script></body></html>

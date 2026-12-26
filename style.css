@@ -776,6 +776,12 @@ img.logo-width {
   color: var(--light-white);
 }
 
+@media (max-width: 900px) {
+  .hero-section {
+    background-image: url("./images/hero_bg-sm.webp");
+  }
+}
+
 .hero-section > .container {
   height: auto !important;
 }
