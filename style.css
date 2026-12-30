@@ -1521,6 +1521,35 @@ footer {
   border-radius: 8px;
   display: block;
 }
+.job-photo-full {
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #f3f0e8;
+}
+.job-photo-block {
+  max-width: 28rem;
+  margin: 0.4rem 0 1.6rem;
+}
+.gallery-figure {
+  margin: 0;
+}
+.whole-home-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+.whole-home-layout .yt-facade {
+  width: min(100%, 240px);
+}
+@media (min-width: 768px) {
+  .whole-home-layout {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    align-items: start;
+    gap: 2rem;
+  }
+  .whole-home-layout .yt-facade {
+    width: 220px;
+  }
+}
 .photo-caption {
   color: var(--clr-text-muted);
   font-size: 0.78rem;
@@ -2034,6 +2063,7 @@ footer {
 .yt-shorts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
+  justify-content: start;
   gap: 1.25rem;
   margin: 1.25rem 0 0.5rem;
 }
@@ -2055,8 +2085,9 @@ footer {
 .yt-facade iframe {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
-  object-fit: cover;
+  object-fit: contain;
   border: 0;
   background: #111;
 }
@@ -2131,6 +2162,10 @@ footer {
   #watch .yt-shorts {
     grid-template-columns: 1fr 1fr;
     max-width: none;
+  }
+  .page-section .yt-shorts {
+    grid-template-columns: minmax(0, 240px);
+    justify-content: center;
   }
 }
 .google-rating {
