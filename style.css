@@ -957,7 +957,7 @@ a.contractor-link:hover {
   background: var(--card);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
-  padding: 2.2rem 1.8rem 4.4rem;
+  padding: 2.2rem 1.8rem;
   height: 100%;
   overflow: hidden;
   transition: var(--transition);
@@ -1008,18 +1008,6 @@ a.contractor-link:hover {
   line-height: 1.75;
   position: relative;
   z-index: 1;
-}
-.service-num {
-  position: absolute;
-  bottom: 0.85rem;
-  right: 1.15rem;
-  font-family: "Cormorant Garamond", serif;
-  font-size: 2.6rem;
-  font-weight: 500;
-  color: #8a7352;
-  line-height: 1;
-  pointer-events: none;
-  z-index: 0;
 }
 .service-links {
   display: flex;
