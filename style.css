@@ -952,73 +952,80 @@ a.contractor-link:hover {
   padding: 7rem 0;
   background: var(--paper-alt);
 }
-.service-photo-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-}
-.service-photo-card {
+.service-card {
   position: relative;
-  display: block;
-  aspect-ratio: 4 / 3;
-  border-radius: 14px;
-  overflow: hidden;
-  background: #18489c;
-  color: #fff;
-  text-decoration: none;
-}
-.service-photo-card img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  padding: 2.2rem 1.8rem;
   height: 100%;
-  object-fit: cover;
-  display: block;
+  overflow: hidden;
+  transition: var(--transition);
 }
-.service-photo-card::after {
+.service-card::before {
   content: "";
   position: absolute;
+  top: 0;
   left: 0;
-  right: 0;
-  bottom: 0;
-  height: 62%;
-  background: linear-gradient(to top, rgba(8, 12, 22, 0.88) 0%, rgba(8, 12, 22, 0.62) 42%, rgba(8, 12, 22, 0) 100%);
-  pointer-events: none;
+  width: 3px;
+  height: 0;
+  background: linear-gradient(180deg, var(--clr-gold), transparent);
+  transition: height 0.5s ease;
 }
-.service-photo-card .txt {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 2;
-  padding: 0 1.2rem 1.15rem;
+.service-card:hover::before {
+  height: 100%;
 }
-.service-photo-card h3 {
-  margin: 0 0 0.3rem;
-  font-family: "Cormorant Garamond", serif;
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200, 175, 120, 0.35);
+}
+.service-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  background: rgba(200, 175, 120, 0.12);
+  border: 1px solid var(--clr-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--clr-gold);
+  margin-bottom: 1.4rem;
+  position: relative;
+  z-index: 1;
+}
+.service-title {
+  font-size: 1.45rem;
   font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.1;
-  color: #fff;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+  color: var(--clr-text);
+  margin-bottom: 0.8rem;
+  position: relative;
+  z-index: 1;
 }
-.service-photo-card p {
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.45;
-  color: #fff;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+.service-desc {
+  font-size: 0.88rem;
+  color: var(--clr-text-muted);
+  line-height: 1.75;
+  position: relative;
+  z-index: 1;
 }
-.service-photo-card:hover,
-.service-photo-card:focus-visible {
-  color: #fff;
+.service-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+  position: relative;
+  z-index: 1;
 }
-.service-photo-card:focus-visible {
-  outline: 3px solid #c9a24a;
-  outline-offset: 3px;
+.service-links a {
+  color: var(--gold-text);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
 }
-.service-photo-card--plain {
-  background: #18489c;
+.service-links a:hover {
+  color: var(--ink);
 }
 .services-note {
   margin: 1.4rem 0 0;
@@ -1029,13 +1036,9 @@ a.contractor-link:hover {
   margin: 2rem 0 0;
   text-align: center;
 }
-@media (min-width: 768px) {
-  .service-photo-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-  }
-  .service-photo-card h3 {
-    font-size: 1.65rem;
+@media (min-width: 992px) {
+  .service-card-grid {
+    justify-content: center;
   }
 }
 #whole-home,
