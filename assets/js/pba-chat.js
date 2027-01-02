@@ -75,26 +75,9 @@
       ]
     },
     {
-      id: "stuart",
-      q: "Do you install tile in Stuart, FL?",
-      a: "Yes. PBA Tile & Marble does tile installation in Stuart, FL. We come to your home or job site. Send a few photos first so we can give you a ballpark before we drive out. Call or text 561-632-7480 to talk about your project.",
-      keys: [["stuart", 12]]
-    },
-    {
-      id: "psl",
-      q: "Is there a tile installer near me in Port St. Lucie?",
-      a: "Yes. PBA Tile & Marble does tile installation in Port St. Lucie, FL. We come to your home or job site. Send a few photos first so we can give you a ballpark before we drive out. Call or text 561-632-7480 to talk about your project.",
-      keys: [
-        ["port st lucie", 12],
-        ["port saint lucie", 12],
-        ["st lucie", 8],
-        ["psl", 8]
-      ]
-    },
-    {
       id: "services",
       q: "What tile work do you do?",
-      a: "Bathrooms and showers (cement board, waterproofing and tile), niches and benches, floors, LVP installation, marble, backsplashes, large-format tile, tile repairs, and commercial tile.",
+      a: "Bathrooms and showers (cement board, waterproofing and tile), niches and benches, floors, LVP installation, marble, backsplashes, large-format tile, and tile repairs.",
       keys: [
         ["what tile work", 8],
         ["what do you do", 8],
@@ -110,8 +93,6 @@
         ["marble", 4],
         ["lvp", 7],
         ["luxury vinyl", 7],
-        ["commercial tile", 6],
-        ["commercial", 4],
         ["tile repair", 11],
         ["cement board", 6],
         ["kitchen tile", 5],
@@ -419,9 +400,23 @@
     "hydroban"
   ];
 
+  var AREA_CHECK =
+    "Please call or text 561-632-7480 and we can talk about your project.";
+
+  function asksOutsideListedArea(n) {
+    return (
+      has(n, "stuart") ||
+      has(n, "port st lucie") ||
+      has(n, "port saint lucie") ||
+      has(n, "st lucie") ||
+      has(n, "psl")
+    );
+  }
+
   function matchQuery(text) {
     var n = norm(text);
     if (n === "  " || n.trim() === "") return null;
+    if (asksOutsideListedArea(n)) return "area-check";
     for (var b = 0; b < BLOCKED.length; b++) {
       if (has(n, BLOCKED[b])) return null;
     }
@@ -468,6 +463,7 @@
     THANKS: THANKS,
     SMS_BODY: SMS_BODY,
     QUESTIONS: QUESTIONS,
+    AREA_CHECK: AREA_CHECK,
     matchQuery: matchQuery,
     actionButtons: actionButtons
   };
@@ -564,6 +560,12 @@
     if (!cleaned) return;
     var user = appendUser(cleaned);
     var id = matchQuery(cleaned);
+    if (id === "area-check") {
+      appendBot(AREA_CHECK);
+      announce(AREA_CHECK);
+      scrollToNode(user);
+      return;
+    }
     var item = id ? questionById(id) : null;
     if (item) {
       appendBot(item.a);
