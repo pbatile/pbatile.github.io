@@ -40,6 +40,7 @@
 .bi-gem::before { content: "\f3e6"; }
 .bi-geo-alt::before { content: "\f3e8"; }
 .bi-grid-3x3::before { content: "\f3fa"; }
+.bi-hammer::before { content: "\f3ff"; }
 .bi-house-door::before { content: "\f423"; }
 .bi-instagram::before { content: "\f437"; }
 .bi-layout-text-window::before { content: "\f464"; }

@@ -1048,6 +1048,11 @@ a.contractor-link:hover {
   margin: 2rem 0 0;
   text-align: center;
 }
+@media (min-width: 992px) {
+  .service-card-grid {
+    justify-content: center;
+  }
+}
 #whole-home,
 #how-it-works {
   padding: 5.5rem 0;
