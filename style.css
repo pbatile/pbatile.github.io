@@ -2084,23 +2084,35 @@ footer {
   padding: 4.75rem 0 5.25rem;
   background: var(--paper-alt);
 }
-#watch .yt-shorts {
-  grid-template-columns: minmax(0, 20rem);
+.watch-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 18.5rem) minmax(0, 28rem);
+  gap: 1.75rem 2.75rem;
+  align-items: center;
   justify-content: start;
-  max-width: 20rem;
-  margin-top: 1.5rem;
+  margin-top: 1.75rem;
+}
+.watch-feature .yt-facade {
+  width: 100%;
+  max-width: 18.5rem;
+}
+.watch-feature-copy .about-body {
+  margin-bottom: 0;
+  max-width: 26rem;
 }
 @media (max-width: 767.98px) {
-  #watch .yt-shorts {
+  .watch-feature {
     grid-template-columns: minmax(0, 18rem);
-    justify-content: center;
-    max-width: 18rem;
+    justify-items: center;
+    text-align: center;
+  }
+  .watch-feature-copy .about-body {
     margin-left: auto;
     margin-right: auto;
   }
 }
 .yt-more {
-  margin: 1.35rem 0 0;
+  margin: 1.15rem 0 0;
 }
 .yt-more a {
   color: var(--gold-text);
@@ -2116,29 +2128,41 @@ footer {
   padding: 4.75rem 0 5.25rem;
   background: var(--paper);
 }
-.ig-fallback {
-  max-width: 36rem;
-  padding: 1.6rem 1.5rem 1.7rem;
-  background: var(--card);
-  border: 1px solid var(--light-border);
-  border-radius: 8px;
-}
-.ig-handle {
-  margin: 0 0 0.45rem;
-  color: var(--clr-text);
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.7rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-.ig-fallback .about-body {
-  margin-bottom: 1.15rem;
-}
-.ig-widget-slot:empty {
-  display: none;
-}
-.ig-widget-slot:not(:empty) {
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
   margin-top: 1.5rem;
+}
+.ig-tile {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #1a1814;
+}
+.ig-tile picture,
+.ig-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ig-tile img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+.ig-tile:focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 3px;
+}
+.ig-follow {
+  margin: 1.5rem 0 0;
+}
+@media (min-width: 768px) {
+  .ig-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
 }
 .google-rating {
   margin: 0 0 1.35rem;
